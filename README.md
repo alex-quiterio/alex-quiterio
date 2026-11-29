@@ -84,8 +84,17 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/rusty-diary.svg" width="32" height="32" alt=""> [**rusty-diary**](https://github.com/alex-quiterio/rusty-diary) | Rust | A diary application for securely recording daily entries. |
 | <img src="assets/logos/lock-guard.png" width="32" height="32" alt=""> [**lock-guard**](https://github.com/alex-quiterio/lock-guard) | Swift | Tells you if someone touched your Mac while the screen was locked. |
 | <img src="assets/logos/precog-trend-radar.svg" width="32" height="32" alt=""> [**precog-trend-radar**](https://github.com/alex-quiterio/precog-trend-radar) | TypeScript | A morning brief of world attention trends. Tracks topics, never people. |
+
+</details>
+
+<details>
+<summary><b>🌀 Systems, explained</b></summary>
+
+| Repo | Stack | What it is |
+| --- | --- | --- |
+| <img src="assets/logos/cybernetics-field-guide.svg" width="32" height="32" alt=""> [**cybernetics-field-guide**](https://alex-quiterio.github.io/cybernetics-field-guide) | HTML | Interactive field guide to cybernetics with working models and real examples. |
+| <img src="assets/logos/power-systems-lab.svg" width="32" height="32" alt=""> [**power-systems-lab**](https://alex-quiterio.github.io/power-systems-lab/) | TypeScript | An interactive lab for how power flows, fails and drifts in 17 political systems. |
 | <img src="assets/logos/oikos.svg" width="32" height="32" alt=""> [**oikos**](https://alex-quiterio.github.io/oikos/) | TypeScript | Explorable maps of energy, nutrient and seed flows through eleven ecosystems, with unknowns marked. |
-| <img src="assets/logos/cybernetics-field-guide.svg" width="32" height="32" alt=""> [**cybernetics-field-guide**](https://github.com/alex-quiterio/cybernetics-field-guide) | HTML | Interactive field guide to cybernetics with working models. |
 
 </details>
 
