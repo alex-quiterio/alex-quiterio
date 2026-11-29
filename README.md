@@ -153,7 +153,7 @@ Where I am heading, in rough order of how soon.
 
 ### 📻 Open a channel
 
-- 📫 **Personal:** [alexandre@pm.me](mailto:alexandre@pm.me)
+- 📫 **[Website](https://alex-quiterio.github.io/garden/)**
 - 🛠️ **Work:** [alexandre@seenons.com](mailto:alexandre@seenons.com)
 - ✍️ **Transmissions:** [writing on Medium](https://medium.com/@arielquixote)
 
