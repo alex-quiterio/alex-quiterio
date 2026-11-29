@@ -29,7 +29,6 @@ fuel:  curiosity, hand-rolled protocols, and active hope 🌿
 - **AI engineering and AI factories.** I build with AI every day and design the factory around it: agents and skills wired into real workflows, with the guardrails, review loops and tests that make AI-produced software something you can ship.
 - **Distributed systems from the metal up.** A full blockchain node, a compiler, a Lisp interpreter, Go-style channels in safe Rust.
 - **Product engineering that respects people.** Local-first, privacy-preserving apps where the data stays on your device.
-- **Growing engineers and teams.** Pairing, reviews, architecture workshops.
 
 ### 🚀 Flight log
 
