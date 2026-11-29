@@ -116,7 +116,9 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 
 </details>
 
-### 🔭 Next orbit
+
+<details>
+  <summary><b>🔭 Next orbit</b></summary>
 
 Where I am heading, in rough order of how soon.
 
@@ -125,6 +127,8 @@ Where I am heading, in rough order of how soon.
 - **Next: autonomy.** Beeline grows from a simulator toward real flight dynamics, state estimation and learned policies, with a PX4 bridge as the long-term goal.
 - **Always: local-first, privacy-first apps.** More tools that keep your data on your device and track topics, never people.
 - **Always: climate and the commons.** Software that leaves a measurable mark on the world: circular economy at work, ecosystem and energy-flow explorers on the side.
+
+</details>
 
 ### 🧰 Flight systems
 
