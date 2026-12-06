@@ -94,16 +94,6 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 </details>
 
 <details>
-<summary><b>🛰️ Privacy, signals and simulation</b></summary>
-
-| Repo | Stack | What it is |
-| --- | --- | --- |
-| <img src="assets/logos/beeline.svg" width="32" height="32" alt=""> [**beeline**](https://github.com/alex-quiterio/beeline) | Rust | Autonomous drone simulator: A* planning, bee-inspired optic-flow navigation, PX4-style collision prevention. |
-| <img src="assets/logos/precog-trend-radar.svg" width="32" height="32" alt=""> [**precog-trend-radar**](https://github.com/alex-quiterio/precog-trend-radar) | TypeScript | A morning brief of world attention trends. Tracks topics, never people. |
-
-</details>
-
-<details>
 <summary><b>🌀 Systems, explained</b></summary>
 
 | Repo | Stack | What it is |
@@ -111,6 +101,8 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/cybernetics-field-guide.svg" width="32" height="32" alt=""> [**cybernetics-field-guide**](https://alex-quiterio.github.io/cybernetics-field-guide) | HTML | Interactive field guide to cybernetics with working models and real examples. |
 | <img src="assets/logos/power-systems-lab.svg" width="32" height="32" alt=""> [**power-systems-lab**](https://alex-quiterio.github.io/power-systems-lab/) | TypeScript | An interactive lab for how power flows, fails and drifts in 17 political systems. |
 | <img src="assets/logos/oikos.svg" width="32" height="32" alt=""> [**oikos**](https://alex-quiterio.github.io/oikos/) | TypeScript | Explorable maps of energy, nutrient and seed flows through eleven ecosystems, with unknowns marked. |
+| <img src="assets/logos/beeline.svg" width="32" height="32" alt=""> [**beeline**](https://github.com/alex-quiterio/beeline) | Rust | Autonomous drone simulator: A* planning, bee-inspired optic-flow navigation, PX4-style collision prevention. |
+| <img src="assets/logos/precog-trend-radar.svg" width="32" height="32" alt=""> [**precog-trend-radar**](https://github.com/alex-quiterio/precog-trend-radar) | TypeScript | A morning brief of world attention trends. Tracks topics, never people. |
 
 </details>
 
