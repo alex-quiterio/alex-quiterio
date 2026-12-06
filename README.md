@@ -77,6 +77,7 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | --- | --- | --- |
 | <img src="assets/logos/casement.png" width="32" height="32" alt=""> [**casement**](https://alex-quiterio.github.io/casement/) | Swift | A tiny Spectacle-style window manager for macOS: snap windows into halves, thirds, corners and across displays from the keyboard. |
 | <img src="assets/logos/lock-guard.png" width="32" height="32" alt=""> [**lock-guard**](https://alex-quiterio.github.io/lock-guard/) | Swift | Tells you if someone touched your Mac while the screen was locked. |
+| <img src="assets/logos/plugboard.png" width="32" height="32" alt=""> [**plugboard**](https://github.com/alex-quiterio/plugboard) | Swift | Switch your Tuya smart plugs from the Mac menu bar, straight over Wi-Fi: no hub, no cloud. |
 | <img src="assets/logos/repomate.svg" width="32" height="32" alt=""> [**repomate**](https://github.com/alex-quiterio/repomate) | Ruby | Keeps a fleet of git repositories in sync from one command. |
 | <img src="assets/logos/peekaboo.svg" width="32" height="32" alt=""> [**peekaboo**](https://github.com/alex-quiterio/peekaboo) | Rust · TypeScript | Read-only, privacy-conscious home network audit. |
 
