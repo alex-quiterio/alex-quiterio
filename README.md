@@ -55,7 +55,6 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/blockchain-rs.svg" width="32" height="32" alt=""> [**blockchain-rs**](https://github.com/alex-quiterio/blockchain-rs) | Rust | A small, readable cryptocurrency: proof of work *and* stake, RANDAO beacons, stand-in validators, gossiping peers, and a web UI that explains every block. |
 | <img src="assets/logos/byzantine-quorums.svg" width="32" height="32" alt=""> [**byzantine-quorums**](https://github.com/alex-quiterio/byzantine-quorums) | Java | Quorum replication that keeps serving correctly while some servers lie. |
 | <img src="assets/logos/chann.svg" width="32" height="32" alt=""> [**chann**](https://github.com/alex-quiterio/chann) | Rust | Go-style multi-producer, multi-consumer channels with a real `select`, no `unsafe`. |
-| <img src="assets/logos/blockchain-transactions-rs.svg" width="32" height="32" alt=""> [**blockchain-transactions-rs**](https://github.com/alex-quiterio/blockchain-transactions-rs) | Rust | Accounts and transactions API on axum, sqlx and PostgreSQL. |
 | <img src="assets/logos/message-broker.rb.svg" width="32" height="32" alt=""> [**message-broker.rb**](https://github.com/alex-quiterio/message-broker.rb) | Ruby | A message broker on a Kafka backend. |
 
 </details>
