@@ -61,18 +61,34 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 </details>
 
 <details>
-<summary><b>λ Languages, runtimes and tooling</b></summary>
+<summary><b>λ Languages and runtimes</b></summary>
 
 | Repo | Stack | What it is |
 | --- | --- | --- |
 | <img src="assets/logos/At-Compiler.svg" width="32" height="32" alt=""> [**At-Compiler**](https://github.com/alex-quiterio/At-Compiler) | C++ | A compiler for a tiny symbolic language targeting 32-bit x86. |
 | <img src="assets/logos/ttinylisp.svg" width="32" height="32" alt=""> [**ttinylisp**](https://github.com/alex-quiterio/ttinylisp) | JavaScript | A Lisp interpreter small enough to read in one sitting. |
 | <img src="assets/logos/check-assertions.svg" width="32" height="32" alt=""> [**check-assertions**](https://github.com/alex-quiterio/check-assertions) | Java | Runtime-checked `@Assertion` annotations injected at class-load time. |
-| <img src="assets/logos/playgrounds.svg" width="32" height="32" alt=""> [**playgrounds**](https://github.com/alex-quiterio/playgrounds) | C · Go · Ruby · Prolog · Lisp | Algorithm and language exercises, each with its own tests. |
+
+</details>
+
+<details>
+<summary><b>🧰 Tooling</b></summary>
+
+| Repo | Stack | What it is |
+| --- | --- | --- |
 | <img src="assets/logos/casement.png" width="32" height="32" alt=""> [**casement**](https://alex-quiterio.github.io/casement/) | Swift | A tiny Spectacle-style window manager for macOS: snap windows into halves, thirds, corners and across displays from the keyboard. |
+| <img src="assets/logos/lock-guard.png" width="32" height="32" alt=""> [**lock-guard**](https://alex-quiterio.github.io/lock-guard/) | Swift | Tells you if someone touched your Mac while the screen was locked. |
 | <img src="assets/logos/repomate.svg" width="32" height="32" alt=""> [**repomate**](https://github.com/alex-quiterio/repomate) | Ruby | Keeps a fleet of git repositories in sync from one command. |
+
+</details>
+
+<details>
+<summary><b>🧪 Experiments and learning</b></summary>
+
+| Repo | Stack | What it is |
+| --- | --- | --- |
+| <img src="assets/logos/playgrounds.svg" width="32" height="32" alt=""> [**playgrounds**](https://github.com/alex-quiterio/playgrounds) | C · Go · Ruby · Prolog · Lisp | Algorithm and language exercises, each with its own tests. |
 | <img src="assets/logos/rusty-diary.svg" width="32" height="32" alt=""> [**rusty-diary**](https://github.com/alex-quiterio/rusty-diary) | Rust | A diary application for securely recording daily entries. |
-| <img src="assets/logos/peekaboo.svg" width="32" height="32" alt=""> [**peekaboo**](https://github.com/alex-quiterio/peekaboo) | Rust · TypeScript | Read-only, privacy-conscious home network audit. |
 
 </details>
 
@@ -82,7 +98,7 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | Repo | Stack | What it is |
 | --- | --- | --- |
 | <img src="assets/logos/beeline.svg" width="32" height="32" alt=""> [**beeline**](https://github.com/alex-quiterio/beeline) | Rust | Autonomous drone simulator: A* planning, bee-inspired optic-flow navigation, PX4-style collision prevention. |
-| <img src="assets/logos/lock-guard.png" width="32" height="32" alt=""> [**lock-guard**](https://github.com/alex-quiterio/lock-guard) | Swift | Tells you if someone touched your Mac while the screen was locked. |
+| <img src="assets/logos/peekaboo.svg" width="32" height="32" alt=""> [**peekaboo**](https://github.com/alex-quiterio/peekaboo) | Rust · TypeScript | Read-only, privacy-conscious home network audit. |
 | <img src="assets/logos/precog-trend-radar.svg" width="32" height="32" alt=""> [**precog-trend-radar**](https://github.com/alex-quiterio/precog-trend-radar) | TypeScript | A morning brief of world attention trends. Tracks topics, never people. |
 
 </details>
