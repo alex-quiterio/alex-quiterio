@@ -102,6 +102,7 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/oikos.svg" width="32" height="32" alt=""> [**oikos**](https://alex-quiterio.github.io/oikos/) | TypeScript | Explorable maps of energy, nutrient and seed flows through eleven ecosystems, with unknowns marked. |
 | <img src="assets/logos/beeline.svg" width="32" height="32" alt=""> [**beeline**](https://github.com/alex-quiterio/beeline) | Rust | Autonomous drone simulator: A* planning, bee-inspired optic-flow navigation, PX4-style collision prevention. |
 | <img src="assets/logos/precog-trend-radar.svg" width="32" height="32" alt=""> [**precog-trend-radar**](https://github.com/alex-quiterio/precog-trend-radar) | TypeScript | A morning brief of world attention trends. Tracks topics, never people. |
+| <img src="assets/logos/murmuration.svg" width="32" height="32" alt=""> [**murmuration**](https://github.com/alex-quiterio/murmuration) | TypeScript | Starling flocks as boids with topological neighbours. |
 
 </details>
 
@@ -116,7 +117,6 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/gratitude-trail.svg" width="32" height="32" alt=""> [**gratitude-trail**](https://gratitude-trail-vercel.vercel.app) | HTML | A physical gratitude card with a QR code and an append-only timeline. |
 | <img src="assets/logos/garden.svg" width="32" height="32" alt=""> [**garden**](https://github.com/alex-quiterio/garden) | TypeScript | A pixel-art garden that follows the sky over Amsterdam: my personal site. |
 | <img src="assets/logos/wayfarers-atlas.png" width="32" height="32" alt=""> [**wayfarers-atlas**](https://alex-quiterio.github.io/wayfarers-atlas/) | CSS | An interactive map of a notebook, installable as an app. |
-| <img src="assets/logos/murmuration.svg" width="32" height="32" alt=""> [**murmuration**](https://github.com/alex-quiterio/murmuration) | TypeScript | Starling flocks as boids with topological neighbours. |
 | <img src="assets/logos/loopfield.svg" width="32" height="32" alt=""> [**loopfield**](https://github.com/alex-quiterio/loopfield) | JavaScript | Electronic music as code: nine songs in Strudel. |
 | <img src="assets/logos/pixel-dino-splats.png" width="32" height="32" alt=""> [**pixel-dino-splats**](https://github.com/alex-quiterio/pixel-dino-splats) | TypeScript | A pixel-art dinosaur made of 3D gaussian splats. |
 | <img src="assets/logos/thyme-after-thyme.svg" width="32" height="32" alt=""> [**thyme-after-thyme**](https://github.com/alex-quiterio/thyme-after-thyme) | TypeScript | A kitchen timer with proper kitchen sounds. |
