@@ -79,6 +79,7 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/casement.png" width="32" height="32" alt=""> [**casement**](https://alex-quiterio.github.io/casement/) | Swift | A tiny Spectacle-style window manager for macOS: snap windows into halves, thirds, corners and across displays from the keyboard. |
 | <img src="assets/logos/lock-guard.png" width="32" height="32" alt=""> [**lock-guard**](https://alex-quiterio.github.io/lock-guard/) | Swift | Tells you if someone touched your Mac while the screen was locked. |
 | <img src="assets/logos/repomate.svg" width="32" height="32" alt=""> [**repomate**](https://github.com/alex-quiterio/repomate) | Ruby | Keeps a fleet of git repositories in sync from one command. |
+| <img src="assets/logos/peekaboo.svg" width="32" height="32" alt=""> [**peekaboo**](https://github.com/alex-quiterio/peekaboo) | Rust · TypeScript | Read-only, privacy-conscious home network audit. |
 
 </details>
 
@@ -98,7 +99,6 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | Repo | Stack | What it is |
 | --- | --- | --- |
 | <img src="assets/logos/beeline.svg" width="32" height="32" alt=""> [**beeline**](https://github.com/alex-quiterio/beeline) | Rust | Autonomous drone simulator: A* planning, bee-inspired optic-flow navigation, PX4-style collision prevention. |
-| <img src="assets/logos/peekaboo.svg" width="32" height="32" alt=""> [**peekaboo**](https://github.com/alex-quiterio/peekaboo) | Rust · TypeScript | Read-only, privacy-conscious home network audit. |
 | <img src="assets/logos/precog-trend-radar.svg" width="32" height="32" alt=""> [**precog-trend-radar**](https://github.com/alex-quiterio/precog-trend-radar) | TypeScript | A morning brief of world attention trends. Tracks topics, never people. |
 
 </details>
