@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Claude Matrix">
+  <rect width="128" height="128" rx="26" fill="#030a05"/>
+  <rect x="6" y="6" width="116" height="116" rx="21" fill="none" stroke="#1f6b35" stroke-width="3"/>
+  <g font-family="Menlo, monospace" font-size="13" fill="#33ff66">
+    <text x="18" y="30" opacity=".35">0 1 λ</text>
+    <text x="78" y="112" opacity=".35">1 0</text>
+    <text x="18" y="112" opacity=".2">∴</text>
+  </g>
+  <path d="M30 48 L52 64 L30 80" fill="none" stroke="#33ff66" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="62" y="74" width="36" height="8" rx="3" fill="#33ff66"/>
+  <g transform="translate(94 40)" fill="#9dffb5">
+    <path d="M0 -12 L2.6 -2.6 L12 0 L2.6 2.6 L0 12 L-2.6 2.6 L-12 0 L-2.6 -2.6Z"/>
+  </g>
+</svg>

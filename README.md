@@ -77,6 +77,7 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | --- | --- | --- |
 | <img src="assets/logos/casement.png" width="32" height="32" alt=""> [**casement**](https://alex-quiterio.github.io/casement/) | Swift | A tiny Spectacle-style window manager for macOS: snap windows into halves, thirds, corners and across displays from the keyboard. |
 | <img src="assets/logos/lock-guard.png" width="32" height="32" alt=""> [**lock-guard**](https://alex-quiterio.github.io/lock-guard/) | Swift | Tells you if someone touched your Mac while the screen was locked. |
+| <img src="assets/logos/iterm-claude-matrix.svg" width="32" height="32" alt=""> [**iterm-claude-matrix**](https://github.com/alex-quiterio/iterm-claude-matrix) | Python · iTerm2 | A green phosphor iTerm2 setup for Claude Code: a readable palette, a fresh Julia-set fractal on every tab, and Operator Live, a Toolbelt panel with your sessions, tokens and agents. All local. |
 | <img src="assets/logos/plugboard.png" width="32" height="32" alt=""> [**plugboard**](https://github.com/alex-quiterio/plugboard) | Swift | Switch your Tuya smart plugs from the Mac menu bar, straight over Wi-Fi: no hub, no cloud. |
 | <img src="assets/logos/repomate.svg" width="32" height="32" alt=""> [**repomate**](https://github.com/alex-quiterio/repomate) | Ruby | Keeps a fleet of git repositories in sync from one command. |
 | <img src="assets/logos/peekaboo.svg" width="32" height="32" alt=""> [**peekaboo**](https://github.com/alex-quiterio/peekaboo) | Rust · TypeScript | Read-only, privacy-conscious home network audit. |
@@ -119,6 +120,8 @@ Public repositories, by kind (tap a group to open it). Live demos are linked whe
 | <img src="assets/logos/wayfarers-atlas.png" width="32" height="32" alt=""> [**wayfarers-atlas**](https://alex-quiterio.github.io/wayfarers-atlas/) | CSS | An interactive map of a notebook, installable as an app. |
 | <img src="assets/logos/loopfield.svg" width="32" height="32" alt=""> [**loopfield**](https://github.com/alex-quiterio/loopfield) | JavaScript | Electronic music as code: nine songs in Strudel. |
 | <img src="assets/logos/pixel-dino-splats.png" width="32" height="32" alt=""> [**pixel-dino-splats**](https://github.com/alex-quiterio/pixel-dino-splats) | TypeScript | A pixel-art dinosaur made of 3D gaussian splats. |
+| <img src="assets/logos/fortune-tellers-wagon.svg" width="32" height="32" alt=""> [**fortune-tellers-wagon**](https://alex-quiterio.github.io/fortune-tellers-wagon/) | TypeScript | A tarot game at a fortune-teller's caravan table: shuffle for real, solve each card's riddle, then let the teller count the numbers. All 78 cards. |
+| <img src="assets/logos/quiet-phone.svg" width="32" height="32" alt=""> [**quiet-phone**](https://alex-quiterio.github.io/quiet-phone/) | Kotlin · Android | A plain, text-only home screen for Android: words instead of icons, only your basic apps, no notifications from the rest. |
 | <img src="assets/logos/thyme-after-thyme.svg" width="32" height="32" alt=""> [**thyme-after-thyme**](https://github.com/alex-quiterio/thyme-after-thyme) | TypeScript | A kitchen timer with proper kitchen sounds. |
 
 </details>
